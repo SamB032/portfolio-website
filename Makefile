@@ -6,7 +6,7 @@ help: ## Show this help message
 		awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
 
 install: ## Install project dependicies
-	npm install
+	bun install
 
 format: ## Formats react files using prettier
 	npx prettier --write .
