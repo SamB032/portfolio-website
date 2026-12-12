@@ -6,6 +6,7 @@ export default defineConfig({
   base: '/',
   build: {
     outDir: 'build'
+    sourcemap: false,
   },
   optimizeDeps: {
     entries: ['index.html']

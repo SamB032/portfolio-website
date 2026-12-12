@@ -25,6 +25,8 @@ jobs:
       # build the react app
       - name: Build the app
         run: bun run build
+        env:
+          GENERATE_SOURCEMAP: false
 
       #deploy the react app to github pages
       - name: Deploy🚀
