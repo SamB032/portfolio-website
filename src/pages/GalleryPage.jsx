@@ -11,6 +11,10 @@ function GalleryPage() {
   const [index, setIndex] = useState(-1);
   const handleClick = (index, item) => setIndex(index);
 
+  const LazyThumb = ({ imageProps }) => (
+    <img {...imageProps} loading="lazy" decoding="async" />
+  );
+
   return (
     <div>
       <div className="photos">
@@ -27,6 +31,7 @@ function GalleryPage() {
           images={images}
           onClick={handleClick}
           enableImageSelection={false}
+          thumbnailImageComponent={LazyThumb}
           rowHeight={210}
         />
         <Lightbox
